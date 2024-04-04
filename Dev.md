@@ -1,2 +1,0 @@
-`dotnet publish vdesk/vdesk.csproj -c release --output publish/vdesk-86 -r win-x86 -p:PublishSingleFile=true --self-contained true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -p:AllowedReferenceRelatedFileExtensions=*.pdb`
-`dotnet publish vdesk/vdesk.csproj -c release --output publish/vdesk-64 -r win-x64 -p:PublishSingleFile=true --self-contained true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -p:AllowedReferenceRelatedFileExtensions=*.pdb`
